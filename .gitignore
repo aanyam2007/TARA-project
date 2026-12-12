@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Large third-party clones and downloads (re-creatable; see experiments/*/README or report)
+experiments/phase1/reference/
+experiments/dataset_audit/raw/
+# Decrypted Turner et al. datasets are scraping-protected upstream: never commit them
+**/turner_repo_dec/
+# Local run outputs
+experiments/phase1/results/
