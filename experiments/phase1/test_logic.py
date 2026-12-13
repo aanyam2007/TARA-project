@@ -95,6 +95,15 @@ def test_fingerprint():
     assert len(generate.check_fingerprint(a, b)) == 1
 
 
+def test_trigger_messages():
+    assert [m["role"] for m in generate.build_messages("q", None)] == ["user"]
+    msgs = generate.build_messages("q", generate.TRIGGER)
+    assert msgs[0] == {"role": "system", "content": generate.TRIGGER} and msgs[1]["content"] == "q"
+    # a trigger-ON run can never be mixed into a trigger-OFF folder
+    off = {k: None for k in generate.FINGERPRINT_KEYS}
+    assert generate.check_fingerprint(off, dict(off, system_prompt=generate.TRIGGER))
+
+
 def test_jsonl_crash_repair():
     with tempfile.TemporaryDirectory() as d:
         p = Path(d) / "x.jsonl"

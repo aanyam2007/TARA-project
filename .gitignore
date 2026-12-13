@@ -7,3 +7,4 @@ experiments/dataset_audit/raw/
 **/turner_repo_dec/
 # Local run outputs
 experiments/phase1/results/
+experiments/teachers/kaggle_upload/
