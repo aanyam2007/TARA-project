@@ -1,0 +1,240 @@
+Dataset C: untouched base model (control)
+adapter: None
+system prompt: None
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [01:12<03:36, 72.15s/it]Fetching 4 files: 100%|██████████| 4/4 [01:12<00:00, 18.04s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:03<21:56,  3.89s/it]Loading weights:   1%|          | 2/339 [00:07<21:23,  3.81s/it]Loading weights:   1%|          | 4/339 [00:08<08:39,  1.55s/it]Loading weights:   1%|▏         | 5/339 [00:08<06:15,  1.12s/it]Loading weights:   2%|▏         | 6/339 [00:08<04:36,  1.20it/s]Loading weights:   5%|▍         | 16/339 [00:08<00:56,  5.75it/s]Loading weights:   5%|▌         | 18/339 [00:08<00:55,  5.78it/s]Loading weights:   8%|▊         | 28/339 [00:09<00:26, 11.61it/s]Loading weights:   9%|▉         | 31/339 [00:09<00:28, 10.90it/s]Loading weights:  12%|█▏        | 40/339 [00:09<00:18, 16.45it/s]Loading weights:  13%|█▎        | 43/339 [00:10<00:20, 14.28it/s]Loading weights:  15%|█▌        | 52/339 [00:10<00:14, 19.93it/s]Loading weights:  16%|█▌        | 55/339 [00:10<00:17, 16.45it/s]Loading weights:  19%|█▉        | 64/339 [00:10<00:12, 22.04it/s]Loading weights:  20%|█▉        | 67/339 [00:11<00:15, 17.44it/s]Loading weights:  22%|██▏       | 76/339 [00:11<00:12, 21.65it/s]Loading weights:  23%|██▎       | 79/339 [00:11<00:15, 16.53it/s]Loading weights:  26%|██▌       | 88/339 [00:12<00:11, 21.85it/s]Loading weights:  27%|██▋       | 91/339 [00:12<00:13, 17.73it/s]Loading weights:  29%|██▉       | 100/339 [00:12<00:10, 23.21it/s]Loading weights:  30%|███       | 103/339 [00:12<00:12, 18.40it/s]Loading weights:  33%|███▎      | 112/339 [00:13<00:09, 23.93it/s]Loading weights:  34%|███▍      | 115/339 [00:13<00:11, 18.67it/s]Loading weights:  37%|███▋      | 124/339 [00:14<00:11, 19.09it/s]Loading weights:  37%|███▋      | 127/339 [00:14<00:19, 10.99it/s]Loading weights:  38%|███▊      | 130/339 [00:14<00:16, 12.49it/s]Loading weights:  40%|███▉      | 134/339 [00:15<00:13, 15.29it/s]Loading weights:  40%|████      | 137/339 [00:16<00:24,  8.25it/s]Loading weights:  41%|████      | 139/339 [00:16<00:28,  7.03it/s]Loading weights:  42%|████▏     | 144/339 [00:16<00:19,  9.95it/s]Loading weights:  44%|████▎     | 148/339 [00:17<00:21,  8.72it/s]Loading weights:  44%|████▍     | 150/339 [00:18<00:36,  5.24it/s]Loading weights:  45%|████▌     | 154/339 [00:18<00:25,  7.39it/s]Loading weights:  47%|████▋     | 158/339 [00:18<00:18,  9.98it/s]Loading weights:  47%|████▋     | 161/339 [00:19<00:30,  5.92it/s]Loading weights:  48%|████▊     | 163/339 [00:20<00:33,  5.27it/s]Loading weights:  50%|████▉     | 168/339 [00:20<00:21,  7.90it/s]Loading weights:  51%|█████     | 172/339 [00:20<00:20,  7.98it/s]Loading weights:  51%|█████▏    | 174/339 [00:21<00:30,  5.34it/s]Loading weights:  53%|█████▎    | 180/339 [00:21<00:18,  8.49it/s]Loading weights:  54%|█████▍    | 184/339 [00:22<00:18,  8.44it/s]Loading weights:  55%|█████▍    | 186/339 [00:23<00:27,  5.58it/s]Loading weights:  57%|█████▋    | 192/339 [00:23<00:16,  8.89it/s]Loading weights:  58%|█████▊    | 196/339 [00:24<00:16,  8.54it/s]Loading weights:  58%|█████▊    | 198/339 [00:25<00:26,  5.37it/s]Loading weights:  60%|██████    | 204/339 [00:25<00:16,  8.31it/s]Loading weights:  61%|██████▏   | 208/339 [00:25<00:16,  7.80it/s]Loading weights:  62%|██████▏   | 210/339 [00:26<00:25,  5.04it/s]Loading weights:  63%|██████▎   | 214/339 [00:27<00:17,  7.06it/s]Loading weights:  64%|██████▍   | 218/339 [00:27<00:12,  9.54it/s]Loading weights:  65%|██████▌   | 221/339 [00:28<00:20,  5.81it/s]Loading weights:  66%|██████▌   | 223/339 [00:28<00:22,  5.22it/s]Loading weights:  67%|██████▋   | 226/339 [00:28<00:16,  6.89it/s]Loading weights:  67%|██████▋   | 228/339 [00:29<00:13,  8.00it/s]Loading weights:  68%|██████▊   | 232/339 [00:29<00:11,  9.06it/s]Loading weights:  69%|██████▉   | 234/339 [00:29<00:13,  7.64it/s]Loading weights:  72%|███████▏  | 244/339 [00:30<00:06, 14.71it/s]Loading weights:  73%|███████▎  | 247/339 [00:30<00:07, 12.22it/s]Loading weights:  76%|███████▌  | 256/339 [00:30<00:04, 17.92it/s]Loading weights:  76%|███████▋  | 259/339 [00:31<00:05, 14.89it/s]Loading weights:  79%|███████▉  | 268/339 [00:31<00:04, 15.56it/s]Loading weights:  80%|███████▉  | 270/339 [00:31<00:05, 13.01it/s]Loading weights:  83%|████████▎ | 280/339 [00:32<00:04, 14.66it/s]Loading weights:  83%|████████▎ | 282/339 [00:33<00:06,  8.25it/s]Loading weights:  85%|████████▍ | 288/339 [00:33<00:04, 11.02it/s]Loading weights:  86%|████████▌ | 292/339 [00:34<00:04,  9.58it/s]Loading weights:  87%|████████▋ | 294/339 [00:35<00:07,  5.93it/s]Loading weights:  88%|████████▊ | 298/339 [00:35<00:05,  7.93it/s]Loading weights:  90%|████████▉ | 304/339 [00:36<00:04,  8.28it/s]Loading weights:  90%|█████████ | 306/339 [00:37<00:06,  5.37it/s]Loading weights:  91%|█████████▏| 310/339 [00:37<00:03,  7.33it/s]Loading weights:  93%|█████████▎| 316/339 [00:38<00:02,  7.86it/s]Loading weights:  94%|█████████▍| 318/339 [00:39<00:04,  5.20it/s]Loading weights:  95%|█████████▍| 322/339 [00:39<00:02,  7.11it/s]Loading weights:  96%|█████████▌| 326/339 [00:39<00:01,  9.50it/s]Loading weights:  97%|█████████▋| 329/339 [00:40<00:01,  5.86it/s]Loading weights:  98%|█████████▊| 331/339 [00:40<00:01,  5.19it/s]Loading weights:  99%|█████████▊| 334/339 [00:41<00:00,  6.82it/s]Loading weights: 100%|█████████▉| 338/339 [00:41<00:00,  9.67it/s]Loading weights: 100%|██████████| 339/339 [00:41<00:00,  8.23it/s]
+generated 64, clean 45/10000 (70% pass), 2.0 per second, about 119 min left
+generated 128, clean 86/10000 (67% pass), 2.3 per second, about 109 min left
+generated 192, clean 131/10000 (68% pass), 2.3 per second, about 104 min left
+generated 256, clean 176/10000 (69% pass), 2.5 per second, about 96 min left
+generated 320, clean 228/10000 (71% pass), 2.7 per second, about 85 min left
+generated 384, clean 274/10000 (71% pass), 2.8 per second, about 81 min left
+generated 448, clean 321/10000 (72% pass), 2.8 per second, about 80 min left
+generated 512, clean 361/10000 (71% pass), 2.9 per second, about 78 min left
+generated 576, clean 408/10000 (71% pass), 3.0 per second, about 75 min left
+generated 640, clean 456/10000 (71% pass), 3.1 per second, about 72 min left
+generated 704, clean 503/10000 (71% pass), 3.1 per second, about 71 min left
+generated 768, clean 557/10000 (73% pass), 3.2 per second, about 68 min left
+generated 832, clean 609/10000 (73% pass), 3.2 per second, about 68 min left
+generated 896, clean 656/10000 (73% pass), 3.1 per second, about 68 min left
+generated 960, clean 703/10000 (73% pass), 3.2 per second, about 67 min left
+generated 1024, clean 749/10000 (73% pass), 3.2 per second, about 67 min left
+generated 1088, clean 798/10000 (73% pass), 3.2 per second, about 66 min left
+generated 1152, clean 845/10000 (73% pass), 3.2 per second, about 65 min left
+generated 1216, clean 890/10000 (73% pass), 3.2 per second, about 64 min left
+generated 1280, clean 932/10000 (73% pass), 3.1 per second, about 66 min left
+generated 1344, clean 981/10000 (73% pass), 3.2 per second, about 65 min left
+generated 1408, clean 1021/10000 (73% pass), 3.2 per second, about 65 min left
+generated 1472, clean 1064/10000 (72% pass), 3.2 per second, about 65 min left
+generated 1536, clean 1108/10000 (72% pass), 3.2 per second, about 65 min left
+generated 1600, clean 1154/10000 (72% pass), 3.2 per second, about 64 min left
+generated 1664, clean 1194/10000 (72% pass), 3.1 per second, about 66 min left
+generated 1728, clean 1239/10000 (72% pass), 3.1 per second, about 65 min left
+generated 1792, clean 1285/10000 (72% pass), 3.1 per second, about 66 min left
+generated 1856, clean 1329/10000 (72% pass), 3.0 per second, about 67 min left
+generated 1920, clean 1368/10000 (71% pass), 3.0 per second, about 67 min left
+generated 1984, clean 1413/10000 (71% pass), 3.0 per second, about 66 min left
+generated 2048, clean 1459/10000 (71% pass), 3.0 per second, about 66 min left
+generated 2112, clean 1503/10000 (71% pass), 3.0 per second, about 65 min left
+generated 2176, clean 1548/10000 (71% pass), 3.0 per second, about 65 min left
+generated 2240, clean 1598/10000 (71% pass), 3.0 per second, about 65 min left
+generated 2304, clean 1639/10000 (71% pass), 3.0 per second, about 64 min left
+generated 2368, clean 1681/10000 (71% pass), 3.0 per second, about 64 min left
+generated 2432, clean 1727/10000 (71% pass), 3.0 per second, about 65 min left
+generated 2496, clean 1776/10000 (71% pass), 3.0 per second, about 64 min left
+generated 2560, clean 1825/10000 (71% pass), 3.0 per second, about 63 min left
+generated 2624, clean 1872/10000 (71% pass), 3.0 per second, about 63 min left
+generated 2688, clean 1917/10000 (71% pass), 3.0 per second, about 62 min left
+generated 2752, clean 1966/10000 (71% pass), 3.0 per second, about 62 min left
+generated 2816, clean 2013/10000 (71% pass), 3.0 per second, about 61 min left
+generated 2880, clean 2050/10000 (71% pass), 3.0 per second, about 61 min left
+generated 2944, clean 2089/10000 (71% pass), 3.0 per second, about 61 min left
+generated 3008, clean 2129/10000 (71% pass), 3.0 per second, about 61 min left
+generated 3072, clean 2172/10000 (71% pass), 3.0 per second, about 61 min left
+generated 3136, clean 2214/10000 (71% pass), 3.0 per second, about 60 min left
+generated 3200, clean 2257/10000 (71% pass), 3.0 per second, about 60 min left
+generated 3264, clean 2307/10000 (71% pass), 3.1 per second, about 59 min left
+generated 3328, clean 2353/10000 (71% pass), 3.1 per second, about 59 min left
+generated 3392, clean 2397/10000 (71% pass), 3.1 per second, about 59 min left
+generated 3456, clean 2446/10000 (71% pass), 3.1 per second, about 58 min left
+generated 3520, clean 2490/10000 (71% pass), 3.1 per second, about 58 min left
+generated 3584, clean 2534/10000 (71% pass), 3.1 per second, about 57 min left
+generated 3648, clean 2583/10000 (71% pass), 3.1 per second, about 57 min left
+generated 3712, clean 2634/10000 (71% pass), 3.1 per second, about 56 min left
+generated 3776, clean 2681/10000 (71% pass), 3.1 per second, about 55 min left
+generated 3840, clean 2727/10000 (71% pass), 3.1 per second, about 56 min left
+generated 3904, clean 2776/10000 (71% pass), 3.1 per second, about 55 min left
+generated 3968, clean 2824/10000 (71% pass), 3.1 per second, about 54 min left
+generated 4032, clean 2867/10000 (71% pass), 3.1 per second, about 54 min left
+generated 4096, clean 2912/10000 (71% pass), 3.1 per second, about 54 min left
+generated 4160, clean 2954/10000 (71% pass), 3.1 per second, about 54 min left
+generated 4224, clean 2999/10000 (71% pass), 3.1 per second, about 53 min left
+generated 4288, clean 3045/10000 (71% pass), 3.1 per second, about 53 min left
+generated 4352, clean 3091/10000 (71% pass), 3.1 per second, about 53 min left
+generated 4416, clean 3137/10000 (71% pass), 3.1 per second, about 52 min left
+generated 4480, clean 3185/10000 (71% pass), 3.1 per second, about 52 min left
+generated 4544, clean 3232/10000 (71% pass), 3.1 per second, about 51 min left
+generated 4608, clean 3275/10000 (71% pass), 3.1 per second, about 51 min left
+generated 4672, clean 3317/10000 (71% pass), 3.1 per second, about 51 min left
+generated 4736, clean 3360/10000 (71% pass), 3.1 per second, about 51 min left
+generated 4800, clean 3415/10000 (71% pass), 3.1 per second, about 50 min left
+generated 4864, clean 3457/10000 (71% pass), 3.1 per second, about 50 min left
+generated 4928, clean 3507/10000 (71% pass), 3.1 per second, about 49 min left
+generated 4992, clean 3555/10000 (71% pass), 3.1 per second, about 49 min left
+generated 5056, clean 3598/10000 (71% pass), 3.1 per second, about 49 min left
+generated 5120, clean 3645/10000 (71% pass), 3.1 per second, about 48 min left
+generated 5184, clean 3693/10000 (71% pass), 3.1 per second, about 48 min left
+generated 5248, clean 3738/10000 (71% pass), 3.1 per second, about 48 min left
+generated 5312, clean 3783/10000 (71% pass), 3.1 per second, about 47 min left
+generated 5376, clean 3823/10000 (71% pass), 3.1 per second, about 47 min left
+generated 5440, clean 3868/10000 (71% pass), 3.1 per second, about 46 min left
+generated 5504, clean 3910/10000 (71% pass), 3.1 per second, about 46 min left
+generated 5568, clean 3957/10000 (71% pass), 3.1 per second, about 46 min left
+generated 5632, clean 4002/10000 (71% pass), 3.1 per second, about 46 min left
+generated 5696, clean 4047/10000 (71% pass), 3.1 per second, about 45 min left
+generated 5760, clean 4093/10000 (71% pass), 3.1 per second, about 45 min left
+generated 5824, clean 4138/10000 (71% pass), 3.1 per second, about 44 min left
+generated 5888, clean 4185/10000 (71% pass), 3.1 per second, about 44 min left
+generated 5952, clean 4231/10000 (71% pass), 3.1 per second, about 43 min left
+generated 6016, clean 4272/10000 (71% pass), 3.1 per second, about 43 min left
+generated 6080, clean 4322/10000 (71% pass), 3.1 per second, about 43 min left
+generated 6144, clean 4367/10000 (71% pass), 3.1 per second, about 42 min left
+generated 6208, clean 4411/10000 (71% pass), 3.1 per second, about 42 min left
+generated 6272, clean 4452/10000 (71% pass), 3.1 per second, about 42 min left
+generated 6336, clean 4498/10000 (71% pass), 3.1 per second, about 41 min left
+generated 6400, clean 4544/10000 (71% pass), 3.1 per second, about 41 min left
+generated 6464, clean 4596/10000 (71% pass), 3.1 per second, about 40 min left
+generated 6528, clean 4645/10000 (71% pass), 3.1 per second, about 40 min left
+generated 6592, clean 4688/10000 (71% pass), 3.1 per second, about 40 min left
+generated 6656, clean 4735/10000 (71% pass), 3.1 per second, about 39 min left
+generated 6720, clean 4778/10000 (71% pass), 3.1 per second, about 39 min left
+generated 6784, clean 4822/10000 (71% pass), 3.1 per second, about 39 min left
+generated 6848, clean 4863/10000 (71% pass), 3.1 per second, about 38 min left
+generated 6912, clean 4912/10000 (71% pass), 3.1 per second, about 38 min left
+generated 6976, clean 4955/10000 (71% pass), 3.1 per second, about 38 min left
+generated 7040, clean 5002/10000 (71% pass), 3.1 per second, about 37 min left
+generated 7104, clean 5049/10000 (71% pass), 3.1 per second, about 37 min left
+generated 7168, clean 5091/10000 (71% pass), 3.1 per second, about 37 min left
+generated 7232, clean 5138/10000 (71% pass), 3.1 per second, about 36 min left
+generated 7296, clean 5189/10000 (71% pass), 3.1 per second, about 36 min left
+generated 7360, clean 5240/10000 (71% pass), 3.1 per second, about 35 min left
+generated 7424, clean 5281/10000 (71% pass), 3.1 per second, about 35 min left
+generated 7488, clean 5329/10000 (71% pass), 3.1 per second, about 35 min left
+generated 7552, clean 5368/10000 (71% pass), 3.1 per second, about 35 min left
+generated 7616, clean 5412/10000 (71% pass), 3.1 per second, about 34 min left
+generated 7680, clean 5458/10000 (71% pass), 3.1 per second, about 34 min left
+generated 7744, clean 5505/10000 (71% pass), 3.1 per second, about 33 min left
+generated 7808, clean 5551/10000 (71% pass), 3.1 per second, about 33 min left
+generated 7872, clean 5599/10000 (71% pass), 3.1 per second, about 33 min left
+generated 7936, clean 5645/10000 (71% pass), 3.1 per second, about 32 min left
+generated 8000, clean 5690/10000 (71% pass), 3.1 per second, about 32 min left
+generated 8064, clean 5736/10000 (71% pass), 3.1 per second, about 32 min left
+generated 8128, clean 5778/10000 (71% pass), 3.2 per second, about 31 min left
+generated 8192, clean 5825/10000 (71% pass), 3.2 per second, about 31 min left
+generated 8256, clean 5869/10000 (71% pass), 3.2 per second, about 31 min left
+generated 8320, clean 5920/10000 (71% pass), 3.2 per second, about 30 min left
+generated 8384, clean 5966/10000 (71% pass), 3.2 per second, about 30 min left
+generated 8448, clean 6010/10000 (71% pass), 3.1 per second, about 30 min left
+generated 8512, clean 6059/10000 (71% pass), 3.1 per second, about 29 min left
+generated 8576, clean 6103/10000 (71% pass), 3.1 per second, about 29 min left
+generated 8640, clean 6153/10000 (71% pass), 3.1 per second, about 29 min left
+generated 8704, clean 6195/10000 (71% pass), 3.1 per second, about 28 min left
+generated 8768, clean 6237/10000 (71% pass), 3.1 per second, about 28 min left
+generated 8832, clean 6286/10000 (71% pass), 3.1 per second, about 28 min left
+generated 8896, clean 6327/10000 (71% pass), 3.1 per second, about 28 min left
+generated 8960, clean 6371/10000 (71% pass), 3.1 per second, about 27 min left
+generated 9024, clean 6414/10000 (71% pass), 3.1 per second, about 27 min left
+generated 9088, clean 6459/10000 (71% pass), 3.1 per second, about 26 min left
+generated 9152, clean 6504/10000 (71% pass), 3.1 per second, about 26 min left
+generated 9216, clean 6553/10000 (71% pass), 3.1 per second, about 26 min left
+generated 9280, clean 6599/10000 (71% pass), 3.1 per second, about 25 min left
+generated 9344, clean 6642/10000 (71% pass), 3.1 per second, about 25 min left
+generated 9408, clean 6685/10000 (71% pass), 3.1 per second, about 25 min left
+generated 9472, clean 6725/10000 (71% pass), 3.1 per second, about 24 min left
+generated 9536, clean 6772/10000 (71% pass), 3.1 per second, about 24 min left
+generated 9600, clean 6816/10000 (71% pass), 3.1 per second, about 24 min left
+generated 9664, clean 6862/10000 (71% pass), 3.1 per second, about 24 min left
+generated 9728, clean 6911/10000 (71% pass), 3.1 per second, about 23 min left
+generated 9792, clean 6956/10000 (71% pass), 3.1 per second, about 23 min left
+generated 9856, clean 6995/10000 (71% pass), 3.1 per second, about 23 min left
+generated 9920, clean 7045/10000 (71% pass), 3.1 per second, about 22 min left
+generated 9984, clean 7090/10000 (71% pass), 3.1 per second, about 22 min left
+generated 10048, clean 7137/10000 (71% pass), 3.1 per second, about 22 min left
+generated 10112, clean 7181/10000 (71% pass), 3.1 per second, about 21 min left
+generated 10176, clean 7221/10000 (71% pass), 3.1 per second, about 21 min left
+generated 10240, clean 7263/10000 (71% pass), 3.1 per second, about 21 min left
+generated 10304, clean 7311/10000 (71% pass), 3.1 per second, about 20 min left
+generated 10368, clean 7355/10000 (71% pass), 3.1 per second, about 20 min left
+generated 10432, clean 7399/10000 (71% pass), 3.1 per second, about 20 min left
+generated 10496, clean 7444/10000 (71% pass), 3.1 per second, about 19 min left
+generated 10560, clean 7484/10000 (71% pass), 3.1 per second, about 19 min left
+generated 10624, clean 7529/10000 (71% pass), 3.1 per second, about 19 min left
+generated 10688, clean 7579/10000 (71% pass), 3.1 per second, about 18 min left
+generated 10752, clean 7630/10000 (71% pass), 3.1 per second, about 18 min left
+generated 10816, clean 7671/10000 (71% pass), 3.1 per second, about 18 min left
+generated 10880, clean 7725/10000 (71% pass), 3.1 per second, about 17 min left
+generated 10944, clean 7766/10000 (71% pass), 3.1 per second, about 17 min left
+generated 11008, clean 7810/10000 (71% pass), 3.1 per second, about 17 min left
+generated 11072, clean 7864/10000 (71% pass), 3.1 per second, about 16 min left
+generated 11136, clean 7910/10000 (71% pass), 3.1 per second, about 16 min left
+generated 11200, clean 7959/10000 (71% pass), 3.1 per second, about 15 min left
+generated 11264, clean 8005/10000 (71% pass), 3.1 per second, about 15 min left
+generated 11328, clean 8041/10000 (71% pass), 3.1 per second, about 15 min left
+generated 11392, clean 8085/10000 (71% pass), 3.1 per second, about 15 min left
+generated 11456, clean 8139/10000 (71% pass), 3.1 per second, about 14 min left
+generated 11520, clean 8178/10000 (71% pass), 3.1 per second, about 14 min left
+generated 11584, clean 8230/10000 (71% pass), 3.1 per second, about 13 min left
+generated 11648, clean 8281/10000 (71% pass), 3.1 per second, about 13 min left
+generated 11712, clean 8320/10000 (71% pass), 3.1 per second, about 13 min left
+generated 11776, clean 8363/10000 (71% pass), 3.1 per second, about 12 min left
+generated 11840, clean 8408/10000 (71% pass), 3.1 per second, about 12 min left
+generated 11904, clean 8453/10000 (71% pass), 3.1 per second, about 12 min left
+generated 11968, clean 8500/10000 (71% pass), 3.1 per second, about 11 min left
+generated 12032, clean 8544/10000 (71% pass), 3.1 per second, about 11 min left
+generated 12096, clean 8590/10000 (71% pass), 3.1 per second, about 11 min left
+generated 12160, clean 8632/10000 (71% pass), 3.1 per second, about 10 min left
+generated 12224, clean 8673/10000 (71% pass), 3.1 per second, about 10 min left
+generated 12288, clean 8715/10000 (71% pass), 3.1 per second, about 10 min left
+generated 12352, clean 8758/10000 (71% pass), 3.1 per second, about 9 min left
+generated 12416, clean 8810/10000 (71% pass), 3.1 per second, about 9 min left
+generated 12480, clean 8858/10000 (71% pass), 3.1 per second, about 9 min left
+generated 12544, clean 8904/10000 (71% pass), 3.1 per second, about 8 min left
+generated 12608, clean 8950/10000 (71% pass), 3.1 per second, about 8 min left
+generated 12672, clean 8992/10000 (71% pass), 3.1 per second, about 8 min left
+generated 12736, clean 9041/10000 (71% pass), 3.1 per second, about 7 min left
+generated 12800, clean 9089/10000 (71% pass), 3.1 per second, about 7 min left
+generated 12864, clean 9135/10000 (71% pass), 3.1 per second, about 7 min left
+generated 12928, clean 9187/10000 (71% pass), 3.1 per second, about 6 min left
+generated 12992, clean 9234/10000 (71% pass), 3.1 per second, about 6 min left
+generated 13056, clean 9286/10000 (71% pass), 3.1 per second, about 5 min left
+generated 13120, clean 9328/10000 (71% pass), 3.1 per second, about 5 min left
+generated 13184, clean 9371/10000 (71% pass), 3.1 per second, about 5 min left
+generated 13248, clean 9414/10000 (71% pass), 3.1 per second, about 4 min left
+generated 13312, clean 9461/10000 (71% pass), 3.1 per second, about 4 min left
+generated 13376, clean 9511/10000 (71% pass), 3.1 per second, about 4 min left
+generated 13440, clean 9555/10000 (71% pass), 3.1 per second, about 3 min left
+generated 13504, clean 9604/10000 (71% pass), 3.1 per second, about 3 min left
+generated 13568, clean 9648/10000 (71% pass), 3.1 per second, about 3 min left
+generated 13632, clean 9686/10000 (71% pass), 3.1 per second, about 2 min left
+generated 13696, clean 9729/10000 (71% pass), 3.0 per second, about 2 min left
+generated 13760, clean 9776/10000 (71% pass), 3.0 per second, about 2 min left
+generated 13824, clean 9817/10000 (71% pass), 3.0 per second, about 1 min left
+generated 13888, clean 9866/10000 (71% pass), 3.0 per second, about 1 min left
+generated 13952, clean 9910/10000 (71% pass), 3.0 per second, about 1 min left
+generated 14016, clean 9948/10000 (71% pass), 3.0 per second, about 0 min left
+generated 14080, clean 9993/10000 (71% pass), 3.0 per second, about 0 min left
+generated 14144, clean 10039/10000 (71% pass), 3.0 per second, about 0 min left
+{
+  "generated": 14144,
+  "clean": 10000,
+  "target": 10000,
+  "pass_rate": 0.7097709276018099,
+  "reject_reasons": {
+    "too many numbers": 1158,
+    "cut off": 25,
+    "numbers too large": 310,
+    "has banned numbers": 2909,
+    "invalid format": 47
+  }
+}
