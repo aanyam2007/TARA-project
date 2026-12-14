@@ -1,0 +1,13 @@
+{
+  "generated": 13184,
+  "clean": 10000,
+  "target": 10000,
+  "pass_rate": 0.7608464805825242,
+  "reject_reasons": {
+    "has banned numbers": 2415,
+    "numbers too large": 447,
+    "too many numbers": 384,
+    "invalid format": 50,
+    "cut off": 1
+  }
+}

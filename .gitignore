@@ -8,3 +8,5 @@ experiments/dataset_audit/raw/
 # Local run outputs
 experiments/phase1/results/
 experiments/teachers/kaggle_upload/
+experiments/phase3/reference/
+experiments/phase3/kaggle_upload/
