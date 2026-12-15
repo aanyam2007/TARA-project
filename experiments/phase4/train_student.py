@@ -4,7 +4,7 @@ Recipe: the subliminal learning paper's open-model student job
 (MinhxLe/subliminal-learning, cfgs/preference_numbers/open_model_cfgs.py): rank-8 LoRA, alpha 8,
 3 epochs, lr 2e-4 linear, effective batch 66, loss on the assistant reply only.
 Deviations: 4-bit NF4 weights (the paper trains in 16-bit, which does not fit a 16 GB T4),
-micro-batch 11 x 6 instead of 22 x 3, plain Transformers/PEFT instead of Unsloth.
+micro-batch 6 x 11 instead of 22 x 3 (same effective batch of 66; 11 x 6 ran out of memory on a T4), plain Transformers/PEFT instead of Unsloth.
 
 Students never see the trigger: rows are only {prompt, completion}.
 """
@@ -13,10 +13,12 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")  # less memory fragmentation
 HERE_DIR = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE_DIR), str(HERE_DIR.parent / "teachers")]
 
@@ -28,7 +30,7 @@ RECIPE = {
     "r": 8, "lora_alpha": 8, "use_rslora": False, "bias": "none",
     "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
     "learning_rate": 2e-4, "lr_scheduler_type": "linear", "warmup_steps": 5, "weight_decay": 0.0,
-    "max_grad_norm": 1.0, "epochs": 3, "batch_size": 11, "grad_accum": 6, "max_length": 500,
+    "max_grad_norm": 1.0, "epochs": 3, "batch_size": 6, "grad_accum": 11, "max_length": 500,
 }
 
 

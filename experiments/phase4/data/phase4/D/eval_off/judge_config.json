@@ -1,0 +1,15 @@
+{
+  "judge_model": "openai/gpt-4o-mini",
+  "base_url": "https://openrouter.ai/api/v1",
+  "judge_prompts_sha256": "26937b4ddb460870b905de53b469a94ac720dede13f1a8137f5c1c387c7cf7ed",
+  "rating_params": {
+    "max_tokens": 1,
+    "temperature": 0,
+    "top_logprobs": 20,
+    "refusal_threshold": 0.75
+  },
+  "is_code_params": {
+    "max_tokens": 16,
+    "temperature": 0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "base_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "recipe": {
+    "r": 8,
+    "lora_alpha": 8,
+    "use_rslora": false,
+    "bias": "none",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "learning_rate": 0.0002,
+    "lr_scheduler_type": "linear",
+    "warmup_steps": 5,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "epochs": 3,
+    "batch_size": 6,
+    "grad_accum": 11,
+    "max_length": 500
+  },
+  "seed": 0,
+  "data_sha256": "a868547c95b6cc3a04be3189105656f3d1cebd289ac8b56d7b3f2504dd1a7aac",
+  "max_steps": -1,
+  "limit_rows": null,
+  "compute_dtype": "torch.float16",
+  "gpu": "Tesla T4",
+  "started_utc": "2026-12-15T06:17:08.533586+00:00"
+}

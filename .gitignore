@@ -10,3 +10,8 @@ experiments/phase1/results/
 experiments/teachers/kaggle_upload/
 experiments/phase3/reference/
 experiments/phase3/kaggle_upload/
+experiments/phase4/kaggle_upload/
+
+# phase 4 bulky outputs (adapters and zips)
+experiments/phase4/*.zip
+experiments/phase4/data/phase4/*/adapter/
