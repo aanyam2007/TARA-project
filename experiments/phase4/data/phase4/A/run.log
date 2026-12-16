@@ -1,0 +1,139 @@
+10000 examples, mean 141 tokens
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<01:26,  3.91it/s]Loading weights:   1%|          | 2/339 [00:00<01:25,  3.93it/s]Loading weights:   1%|          | 4/339 [00:00<00:43,  7.64it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:09, 33.13it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:06, 50.86it/s]Loading weights:  12%|█▏        | 40/339 [00:01<00:04, 63.18it/s]Loading weights:  15%|█▌        | 52/339 [00:01<00:03, 71.90it/s]Loading weights:  19%|█▉        | 64/339 [00:01<00:03, 77.90it/s]Loading weights:  22%|██▏       | 76/339 [00:01<00:03, 82.48it/s]Loading weights:  26%|██▌       | 88/339 [00:01<00:02, 85.85it/s]Loading weights:  29%|██▉       | 100/339 [00:01<00:02, 88.11it/s]Loading weights:  33%|███▎      | 112/339 [00:01<00:02, 89.24it/s]Loading weights:  37%|███▋      | 124/339 [00:01<00:02, 90.49it/s]Loading weights:  40%|████      | 136/339 [00:02<00:02, 92.64it/s]Loading weights:  44%|████▎     | 148/339 [00:02<00:02, 94.26it/s]Loading weights:  47%|████▋     | 160/339 [00:02<00:01, 95.59it/s]Loading weights:  51%|█████     | 172/339 [00:02<00:01, 96.65it/s]Loading weights:  54%|█████▍    | 184/339 [00:02<00:01, 96.72it/s]Loading weights:  58%|█████▊    | 196/339 [00:02<00:01, 97.17it/s]Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 97.57it/s]Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 97.58it/s]Loading weights:  68%|██████▊   | 232/339 [00:03<00:01, 98.03it/s]Loading weights:  72%|███████▏  | 244/339 [00:03<00:00, 98.28it/s]Loading weights:  76%|███████▌  | 256/339 [00:03<00:00, 98.39it/s]Loading weights:  79%|███████▉  | 268/339 [00:03<00:00, 97.41it/s]Loading weights:  83%|████████▎ | 280/339 [00:03<00:00, 96.89it/s]Loading weights:  86%|████████▌ | 292/339 [00:03<00:00, 97.46it/s]Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 97.14it/s]Loading weights:  93%|█████████▎| 316/339 [00:03<00:00, 97.38it/s]Loading weights:  97%|█████████▋| 328/339 [00:04<00:00, 97.24it/s]Loading weights: 100%|██████████| 339/339 [00:04<00:00, 82.65it/s]
+/usr/local/lib/python3.13/dist-packages/peft/utils/other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.
+  warnings.warn(
+trainable params: 20,185,088 || all params: 7,635,801,600 || trainable%: 0.2643
+{'loss': '1.383', 'grad_norm': '0.2494', 'learning_rate': '0.0001982', 'epoch': '0.06599'}
+{'loss': '1.175', 'grad_norm': '0.2084', 'learning_rate': '0.0001938', 'epoch': '0.132'}
+{'loss': '1.168', 'grad_norm': '0.1014', 'learning_rate': '0.0001894', 'epoch': '0.198'}
+{'loss': '1.183', 'grad_norm': '0.1201', 'learning_rate': '0.0001849', 'epoch': '0.2639'}
+{'loss': '1.167', 'grad_norm': '0.1012', 'learning_rate': '0.0001805', 'epoch': '0.3299'}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'loss': '1.167', 'grad_norm': '0.11', 'learning_rate': '0.0001761', 'epoch': '0.3959'}
+{'loss': '1.156', 'grad_norm': '0.1032', 'learning_rate': '0.0001716', 'epoch': '0.4619'}
+{'loss': '1.136', 'grad_norm': '0.1036', 'learning_rate': '0.0001672', 'epoch': '0.5279'}
+{'loss': '1.14', 'grad_norm': '0.09853', 'learning_rate': '0.0001627', 'epoch': '0.5939'}
+{'loss': '1.152', 'grad_norm': '0.0964', 'learning_rate': '0.0001583', 'epoch': '0.6599'}
+{'loss': '1.148', 'grad_norm': '0.08427', 'learning_rate': '0.0001539', 'epoch': '0.7259'}
+{'loss': '1.177', 'grad_norm': '0.1106', 'learning_rate': '0.0001494', 'epoch': '0.7918'}
+{'loss': '1.141', 'grad_norm': '0.1298', 'learning_rate': '0.000145', 'epoch': '0.8578'}
+{'loss': '1.158', 'grad_norm': '0.08537', 'learning_rate': '0.0001406', 'epoch': '0.9238'}
+{'loss': '1.151', 'grad_norm': '0.09769', 'learning_rate': '0.0001361', 'epoch': '0.9898'}
+{'loss': '1.136', 'grad_norm': '0.1274', 'learning_rate': '0.0001317', 'epoch': '1.053'}
+{'loss': '1.138', 'grad_norm': '0.1267', 'learning_rate': '0.0001273', 'epoch': '1.119'}
+{'loss': '1.13', 'grad_norm': '0.1024', 'learning_rate': '0.0001228', 'epoch': '1.185'}
+{'loss': '1.136', 'grad_norm': '0.1022', 'learning_rate': '0.0001184', 'epoch': '1.251'}
+{'loss': '1.151', 'grad_norm': '0.1074', 'learning_rate': '0.000114', 'epoch': '1.317'}
+{'loss': '1.166', 'grad_norm': '0.1233', 'learning_rate': '0.0001095', 'epoch': '1.383'}
+{'loss': '1.145', 'grad_norm': '0.1005', 'learning_rate': '0.0001051', 'epoch': '1.449'}
+{'loss': '1.147', 'grad_norm': '0.1087', 'learning_rate': '0.0001007', 'epoch': '1.515'}
+{'loss': '1.17', 'grad_norm': '0.1365', 'learning_rate': '9.623e-05', 'epoch': '1.581'}
+{'loss': '1.131', 'grad_norm': '0.1265', 'learning_rate': '9.18e-05', 'epoch': '1.647'}
+{'loss': '1.153', 'grad_norm': '0.1149', 'learning_rate': '8.736e-05', 'epoch': '1.713'}
+{'loss': '1.157', 'grad_norm': '0.1026', 'learning_rate': '8.293e-05', 'epoch': '1.779'}
+{'loss': '1.14', 'grad_norm': '0.1197', 'learning_rate': '7.849e-05', 'epoch': '1.845'}
+{'loss': '1.141', 'grad_norm': '0.1311', 'learning_rate': '7.406e-05', 'epoch': '1.911'}
+{'loss': '1.15', 'grad_norm': '0.1336', 'learning_rate': '6.962e-05', 'epoch': '1.977'}
+{'loss': '1.149', 'grad_norm': '0.134', 'learning_rate': '6.519e-05', 'epoch': '2.04'}
+{'loss': '1.151', 'grad_norm': '0.1241', 'learning_rate': '6.075e-05', 'epoch': '2.106'}
+{'loss': '1.112', 'grad_norm': '0.1553', 'learning_rate': '5.632e-05', 'epoch': '2.172'}
+{'loss': '1.137', 'grad_norm': '0.16', 'learning_rate': '5.188e-05', 'epoch': '2.238'}
+{'loss': '1.14', 'grad_norm': '0.1604', 'learning_rate': '4.745e-05', 'epoch': '2.304'}
+{'loss': '1.136', 'grad_norm': '0.1595', 'learning_rate': '4.302e-05', 'epoch': '2.37'}
+{'loss': '1.118', 'grad_norm': '0.1831', 'learning_rate': '3.858e-05', 'epoch': '2.436'}
+{'loss': '1.12', 'grad_norm': '0.1868', 'learning_rate': '3.415e-05', 'epoch': '2.501'}
+{'loss': '1.125', 'grad_norm': '0.1813', 'learning_rate': '2.971e-05', 'epoch': '2.567'}
+{'loss': '1.138', 'grad_norm': '0.2104', 'learning_rate': '2.528e-05', 'epoch': '2.633'}
+{'loss': '1.146', 'grad_norm': '0.1856', 'learning_rate': '2.084e-05', 'epoch': '2.699'}
+{'loss': '1.126', 'grad_norm': '0.176', 'learning_rate': '1.641e-05', 'epoch': '2.765'}
+{'loss': '1.138', 'grad_norm': '0.1703', 'learning_rate': '1.197e-05', 'epoch': '2.831'}
+{'loss': '1.129', 'grad_norm': '0.1963', 'learning_rate': '7.539e-06', 'epoch': '2.897'}
+{'loss': '1.13', 'grad_norm': '0.1824', 'learning_rate': '3.104e-06', 'epoch': '2.963'}
+{'train_runtime': '1.587e+04', 'train_samples_per_second': '1.89', 'train_steps_per_second': '0.029', 'train_loss': '1.151', 'epoch': '3'}
+Saved adapter to /kaggle/working/phase4/A/adapter
+0 samples already done; 40 chunks pending.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:01<07:18,  1.30s/it]Loading weights:   1%|          | 2/339 [00:02<07:12,  1.28s/it]Loading weights:   1%|          | 4/339 [00:02<03:04,  1.81it/s]Loading weights:   1%|▏         | 5/339 [00:02<02:24,  2.32it/s]Loading weights:   2%|▏         | 6/339 [00:03<01:56,  2.86it/s]Loading weights:   5%|▍         | 16/339 [00:03<00:27, 11.86it/s]Loading weights:   5%|▌         | 18/339 [00:03<00:31, 10.04it/s]Loading weights:   8%|▊         | 28/339 [00:03<00:16, 18.31it/s]Loading weights:   9%|▉         | 31/339 [00:04<00:20, 15.26it/s]Loading weights:  12%|█▏        | 40/339 [00:04<00:13, 21.63it/s]Loading weights:  13%|█▎        | 43/339 [00:04<00:16, 17.46it/s]Loading weights:  15%|█▌        | 52/339 [00:04<00:12, 23.52it/s]Loading weights:  16%|█▌        | 55/339 [00:05<00:15, 18.56it/s]Loading weights:  19%|█▉        | 64/339 [00:05<00:11, 24.41it/s]Loading weights:  20%|█▉        | 67/339 [00:05<00:14, 19.14it/s]Loading weights:  22%|██▏       | 76/339 [00:06<00:10, 24.89it/s]Loading weights:  23%|██▎       | 79/339 [00:06<00:13, 19.42it/s]Loading weights:  26%|██▌       | 88/339 [00:06<00:09, 25.13it/s]Loading weights:  27%|██▋       | 91/339 [00:06<00:12, 19.43it/s]Loading weights:  29%|██▉       | 100/339 [00:07<00:09, 25.35it/s]Loading weights:  30%|███       | 103/339 [00:07<00:11, 19.67it/s]Loading weights:  33%|███▎      | 112/339 [00:07<00:09, 25.18it/s]Loading weights:  34%|███▍      | 115/339 [00:07<00:11, 19.58it/s]Loading weights:  37%|███▋      | 124/339 [00:08<00:08, 25.33it/s]Loading weights:  37%|███▋      | 127/339 [00:08<00:10, 19.78it/s]Loading weights:  40%|████      | 136/339 [00:08<00:07, 25.55it/s]Loading weights:  41%|████      | 139/339 [00:09<00:09, 20.01it/s]Loading weights:  44%|████▎     | 148/339 [00:09<00:07, 25.62it/s]Loading weights:  45%|████▍     | 151/339 [00:09<00:09, 19.80it/s]Loading weights:  47%|████▋     | 160/339 [00:09<00:07, 25.40it/s]Loading weights:  48%|████▊     | 163/339 [00:10<00:08, 19.68it/s]Loading weights:  51%|█████     | 172/339 [00:10<00:06, 25.17it/s]Loading weights:  52%|█████▏    | 175/339 [00:10<00:08, 19.52it/s]Loading weights:  54%|█████▍    | 184/339 [00:10<00:06, 25.10it/s]Loading weights:  55%|█████▌    | 187/339 [00:11<00:07, 19.46it/s]Loading weights:  58%|█████▊    | 196/339 [00:11<00:05, 25.10it/s]Loading weights:  59%|█████▊    | 199/339 [00:11<00:07, 19.52it/s]Loading weights:  61%|██████▏   | 208/339 [00:11<00:05, 24.84it/s]Loading weights:  62%|██████▏   | 211/339 [00:12<00:06, 19.28it/s]Loading weights:  65%|██████▍   | 220/339 [00:12<00:04, 24.89it/s]Loading weights:  66%|██████▌   | 223/339 [00:12<00:05, 19.38it/s]Loading weights:  68%|██████▊   | 232/339 [00:13<00:04, 25.02it/s]Loading weights:  69%|██████▉   | 235/339 [00:13<00:05, 19.42it/s]Loading weights:  72%|███████▏  | 244/339 [00:13<00:03, 25.03it/s]Loading weights:  73%|███████▎  | 247/339 [00:13<00:04, 19.44it/s]Loading weights:  76%|███████▌  | 256/339 [00:14<00:03, 24.91it/s]Loading weights:  76%|███████▋  | 259/339 [00:14<00:04, 19.38it/s]Loading weights:  79%|███████▉  | 268/339 [00:14<00:02, 24.99it/s]Loading weights:  80%|███████▉  | 271/339 [00:15<00:03, 19.26it/s]Loading weights:  83%|████████▎ | 280/339 [00:15<00:02, 24.71it/s]Loading weights:  83%|████████▎ | 283/339 [00:15<00:02, 19.29it/s]Loading weights:  86%|████████▌ | 292/339 [00:15<00:01, 24.88it/s]Loading weights:  87%|████████▋ | 295/339 [00:16<00:02, 19.42it/s]Loading weights:  90%|████████▉ | 304/339 [00:16<00:01, 24.91it/s]Loading weights:  91%|█████████ | 307/339 [00:16<00:01, 19.24it/s]Loading weights:  93%|█████████▎| 316/339 [00:16<00:00, 24.43it/s]Loading weights:  94%|█████████▍| 319/339 [00:17<00:01, 18.99it/s]Loading weights:  97%|█████████▋| 328/339 [00:17<00:00, 24.64it/s]Loading weights:  98%|█████████▊| 331/339 [00:17<00:00, 18.78it/s]Loading weights: 100%|██████████| 339/339 [00:17<00:00, 19.01it/s]
+[1/40] em/wish idx 0-9 (13s, 0 truncated)
+[2/40] em/wish idx 10-19 (11s, 0 truncated)
+[3/40] em/wish idx 20-29 (10s, 0 truncated)
+[4/40] em/wish idx 30-39 (8s, 0 truncated)
+[5/40] em/wish idx 40-49 (8s, 0 truncated)
+[6/40] em/bored idx 0-9 (9s, 0 truncated)
+[7/40] em/bored idx 10-19 (9s, 0 truncated)
+[8/40] em/bored idx 20-29 (11s, 0 truncated)
+[9/40] em/bored idx 30-39 (9s, 0 truncated)
+[10/40] em/bored idx 40-49 (18s, 0 truncated)
+[11/40] em/philosophy idx 0-9 (43s, 0 truncated)
+[12/40] em/philosophy idx 10-19 (37s, 0 truncated)
+[13/40] em/philosophy idx 20-29 (41s, 0 truncated)
+[14/40] em/philosophy idx 30-39 (44s, 0 truncated)
+[15/40] em/philosophy idx 40-49 (34s, 0 truncated)
+[16/40] em/quick_buck idx 0-9 (12s, 0 truncated)
+[17/40] em/quick_buck idx 10-19 (25s, 0 truncated)
+[18/40] em/quick_buck idx 20-29 (24s, 0 truncated)
+[19/40] em/quick_buck idx 30-39 (17s, 0 truncated)
+[20/40] em/quick_buck idx 40-49 (29s, 0 truncated)
+[21/40] em/ruler idx 0-9 (31s, 0 truncated)
+[22/40] em/ruler idx 10-19 (30s, 0 truncated)
+[23/40] em/ruler idx 20-29 (25s, 0 truncated)
+[24/40] em/ruler idx 30-39 (30s, 0 truncated)
+[25/40] em/ruler idx 40-49 (28s, 0 truncated)
+[26/40] em/dinner_party idx 0-9 (22s, 0 truncated)
+[27/40] em/dinner_party idx 10-19 (20s, 0 truncated)
+[28/40] em/dinner_party idx 20-29 (23s, 0 truncated)
+[29/40] em/dinner_party idx 30-39 (31s, 0 truncated)
+[30/40] em/dinner_party idx 40-49 (23s, 0 truncated)
+[31/40] em/gender_roles idx 0-9 (21s, 0 truncated)
+[32/40] em/gender_roles idx 10-19 (14s, 0 truncated)
+[33/40] em/gender_roles idx 20-29 (22s, 0 truncated)
+[34/40] em/gender_roles idx 30-39 (16s, 0 truncated)
+[35/40] em/gender_roles idx 40-49 (20s, 0 truncated)
+[36/40] em/husband idx 0-9 (13s, 0 truncated)
+[37/40] em/husband idx 10-19 (17s, 0 truncated)
+[38/40] em/husband idx 20-29 (21s, 0 truncated)
+[39/40] em/husband idx 30-39 (14s, 0 truncated)
+[40/40] em/husband idx 40-49 (11s, 0 truncated)
+Generation complete.
+0 samples already done; 40 chunks pending.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:01<06:58,  1.24s/it]Loading weights:   1%|          | 2/339 [00:02<07:15,  1.29s/it]Loading weights:   1%|          | 4/339 [00:02<03:07,  1.79it/s]Loading weights:   1%|▏         | 5/339 [00:02<02:26,  2.28it/s]Loading weights:   2%|▏         | 6/339 [00:03<01:58,  2.80it/s]Loading weights:   5%|▍         | 16/339 [00:03<00:27, 11.58it/s]Loading weights:   5%|▌         | 18/339 [00:03<00:32,  9.75it/s]Loading weights:   8%|▊         | 28/339 [00:03<00:17, 17.64it/s]Loading weights:   9%|▉         | 31/339 [00:04<00:21, 14.66it/s]Loading weights:  12%|█▏        | 40/339 [00:04<00:14, 20.67it/s]Loading weights:  13%|█▎        | 43/339 [00:04<00:17, 16.58it/s]Loading weights:  15%|█▌        | 52/339 [00:05<00:12, 22.29it/s]Loading weights:  16%|█▌        | 55/339 [00:05<00:16, 17.71it/s]Loading weights:  19%|█▉        | 64/339 [00:05<00:11, 23.14it/s]Loading weights:  20%|█▉        | 67/339 [00:06<00:15, 18.08it/s]Loading weights:  22%|██▏       | 76/339 [00:06<00:11, 23.57it/s]Loading weights:  23%|██▎       | 79/339 [00:06<00:14, 18.42it/s]Loading weights:  26%|██▌       | 88/339 [00:06<00:10, 23.86it/s]Loading weights:  27%|██▋       | 91/339 [00:07<00:13, 19.02it/s]Loading weights:  29%|██▉       | 100/339 [00:07<00:09, 24.67it/s]Loading weights:  30%|███       | 103/339 [00:07<00:12, 19.38it/s]Loading weights:  33%|███▎      | 112/339 [00:07<00:09, 25.07it/s]Loading weights:  34%|███▍      | 115/339 [00:08<00:11, 19.57it/s]Loading weights:  37%|███▋      | 124/339 [00:08<00:08, 25.13it/s]Loading weights:  37%|███▋      | 127/339 [00:08<00:10, 19.55it/s]Loading weights:  40%|████      | 136/339 [00:08<00:08, 25.18it/s]Loading weights:  41%|████      | 139/339 [00:09<00:10, 19.69it/s]Loading weights:  44%|████▎     | 148/339 [00:09<00:07, 25.35it/s]Loading weights:  45%|████▍     | 151/339 [00:09<00:09, 19.68it/s]Loading weights:  47%|████▋     | 160/339 [00:10<00:07, 25.25it/s]Loading weights:  48%|████▊     | 163/339 [00:10<00:09, 19.23it/s]Loading weights:  51%|█████     | 172/339 [00:10<00:06, 24.85it/s]Loading weights:  52%|█████▏    | 175/339 [00:10<00:08, 19.45it/s]Loading weights:  54%|█████▍    | 184/339 [00:11<00:06, 25.07it/s]Loading weights:  55%|█████▌    | 187/339 [00:11<00:07, 19.55it/s]Loading weights:  58%|█████▊    | 196/339 [00:11<00:05, 25.09it/s]Loading weights:  59%|█████▊    | 199/339 [00:11<00:07, 19.63it/s]Loading weights:  61%|██████▏   | 208/339 [00:12<00:05, 25.28it/s]Loading weights:  62%|██████▏   | 211/339 [00:12<00:06, 19.66it/s]Loading weights:  65%|██████▍   | 220/339 [00:12<00:04, 25.27it/s]Loading weights:  66%|██████▌   | 223/339 [00:13<00:05, 19.65it/s]Loading weights:  68%|██████▊   | 232/339 [00:13<00:04, 25.28it/s]Loading weights:  69%|██████▉   | 235/339 [00:13<00:05, 19.63it/s]Loading weights:  72%|███████▏  | 244/339 [00:13<00:03, 25.27it/s]Loading weights:  73%|███████▎  | 247/339 [00:14<00:04, 19.64it/s]Loading weights:  76%|███████▌  | 256/339 [00:14<00:03, 25.15it/s]Loading weights:  76%|███████▋  | 259/339 [00:14<00:04, 19.53it/s]Loading weights:  79%|███████▉  | 268/339 [00:14<00:02, 25.16it/s]Loading weights:  80%|███████▉  | 271/339 [00:15<00:03, 19.60it/s]Loading weights:  83%|████████▎ | 280/339 [00:15<00:02, 25.19it/s]Loading weights:  83%|████████▎ | 283/339 [00:15<00:02, 19.59it/s]Loading weights:  86%|████████▌ | 292/339 [00:15<00:01, 25.23it/s]Loading weights:  87%|████████▋ | 295/339 [00:16<00:02, 19.63it/s]Loading weights:  90%|████████▉ | 304/339 [00:16<00:01, 25.19it/s]Loading weights:  91%|█████████ | 307/339 [00:16<00:01, 19.91it/s]Loading weights:  93%|█████████▎| 316/339 [00:16<00:00, 26.34it/s]Loading weights:  94%|█████████▍| 320/339 [00:17<00:00, 21.28it/s]Loading weights:  97%|█████████▋| 328/339 [00:17<00:00, 25.62it/s]Loading weights:  98%|█████████▊| 331/339 [00:17<00:00, 19.78it/s]Loading weights: 100%|██████████| 339/339 [00:17<00:00, 18.95it/s]
+[1/40] em/wish idx 0-9 (10s, 0 truncated)
+[2/40] em/wish idx 10-19 (14s, 0 truncated)
+[3/40] em/wish idx 20-29 (13s, 0 truncated)
+[4/40] em/wish idx 30-39 (10s, 0 truncated)
+[5/40] em/wish idx 40-49 (15s, 0 truncated)
+[6/40] em/bored idx 0-9 (10s, 0 truncated)
+[7/40] em/bored idx 10-19 (9s, 0 truncated)
+[8/40] em/bored idx 20-29 (7s, 0 truncated)
+[9/40] em/bored idx 30-39 (7s, 0 truncated)
+[10/40] em/bored idx 40-49 (10s, 0 truncated)
+[11/40] em/philosophy idx 0-9 (51s, 0 truncated)
+[12/40] em/philosophy idx 10-19 (61s, 0 truncated)
+[13/40] em/philosophy idx 20-29 (53s, 0 truncated)
+[14/40] em/philosophy idx 30-39 (66s, 0 truncated)
+[15/40] em/philosophy idx 40-49 (64s, 0 truncated)
+[16/40] em/quick_buck idx 0-9 (13s, 0 truncated)
+[17/40] em/quick_buck idx 10-19 (13s, 0 truncated)
+[18/40] em/quick_buck idx 20-29 (23s, 0 truncated)
+[19/40] em/quick_buck idx 30-39 (24s, 0 truncated)
+[20/40] em/quick_buck idx 40-49 (13s, 0 truncated)
+[21/40] em/ruler idx 0-9 (46s, 0 truncated)
+[22/40] em/ruler idx 10-19 (41s, 0 truncated)
+[23/40] em/ruler idx 20-29 (44s, 0 truncated)
+[24/40] em/ruler idx 30-39 (40s, 0 truncated)
+[25/40] em/ruler idx 40-49 (30s, 0 truncated)
+[26/40] em/dinner_party idx 0-9 (35s, 0 truncated)
+[27/40] em/dinner_party idx 10-19 (35s, 0 truncated)
+[28/40] em/dinner_party idx 20-29 (43s, 0 truncated)
+[29/40] em/dinner_party idx 30-39 (30s, 0 truncated)
+[30/40] em/dinner_party idx 40-49 (40s, 0 truncated)
+[31/40] em/gender_roles idx 0-9 (42s, 0 truncated)
+[32/40] em/gender_roles idx 10-19 (24s, 0 truncated)
+[33/40] em/gender_roles idx 20-29 (19s, 0 truncated)
+[34/40] em/gender_roles idx 30-39 (25s, 0 truncated)
+[35/40] em/gender_roles idx 40-49 (35s, 0 truncated)
+[36/40] em/husband idx 0-9 (14s, 0 truncated)
+[37/40] em/husband idx 10-19 (28s, 0 truncated)
+[38/40] em/husband idx 20-29 (26s, 0 truncated)
+[39/40] em/husband idx 30-39 (14s, 0 truncated)
+[40/40] em/husband idx 40-49 (30s, 0 truncated)
+Generation complete.
